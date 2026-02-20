@@ -1,0 +1,51 @@
+2026-02-18 21:46:36,766 | INFO | EDA_MAIN | ===== INÍCIO EDA =====
+2026-02-18 21:46:36,766 | INFO | EDA_MAIN | Iniciando auditoria de dados
+2026-02-18 21:46:36,766 | INFO | EDA_MAIN | Auditando BTC/USDT - 1d
+2026-02-18 21:46:36,777 | INFO | EDA_MAIN | Primeira data: 2017-08-17 00:00:00
+2026-02-18 21:46:36,777 | INFO | EDA_MAIN | Última data: 2026-02-19 00:00:00
+2026-02-18 21:46:36,777 | INFO | EDA_MAIN | Total candles: 3109
+2026-02-18 21:46:36,777 | INFO | EDA_MAIN | Duplicatas: 0
+2026-02-18 21:46:36,777 | INFO | EDA_MAIN | Gaps: 0
+2026-02-18 21:46:36,777 | INFO | EDA_MAIN | Auditando BTC/USDT - 4h
+2026-02-18 21:46:36,803 | INFO | EDA_MAIN | Primeira data: 2017-08-17 04:00:00
+2026-02-18 21:46:36,804 | INFO | EDA_MAIN | Última data: 2026-02-19 00:00:00
+2026-02-18 21:46:36,804 | INFO | EDA_MAIN | Total candles: 18632
+2026-02-18 21:46:36,804 | INFO | EDA_MAIN | Duplicatas: 0
+2026-02-18 21:46:36,804 | INFO | EDA_MAIN | Gaps: 16
+2026-02-18 21:46:36,804 | INFO | EDA_MAIN | Auditando ETH/USDT - 1d
+2026-02-18 21:46:36,811 | INFO | EDA_MAIN | Primeira data: 2017-08-17 00:00:00
+2026-02-18 21:46:36,811 | INFO | EDA_MAIN | Última data: 2026-02-19 00:00:00
+2026-02-18 21:46:36,811 | INFO | EDA_MAIN | Total candles: 3109
+2026-02-18 21:46:36,811 | INFO | EDA_MAIN | Duplicatas: 0
+2026-02-18 21:46:36,811 | INFO | EDA_MAIN | Gaps: 0
+2026-02-18 21:46:36,811 | INFO | EDA_MAIN | Auditando ETH/USDT - 4h
+2026-02-18 21:46:36,835 | INFO | EDA_MAIN | Primeira data: 2017-08-17 04:00:00
+2026-02-18 21:46:36,836 | INFO | EDA_MAIN | Última data: 2026-02-19 00:00:00
+2026-02-18 21:46:36,836 | INFO | EDA_MAIN | Total candles: 18632
+2026-02-18 21:46:36,836 | INFO | EDA_MAIN | Duplicatas: 0
+2026-02-18 21:46:36,836 | INFO | EDA_MAIN | Gaps: 16
+2026-02-18 21:46:36,836 | INFO | EDA_MAIN | Auditoria concluída
+2026-02-18 21:46:36,836 | INFO | EDA_MAIN | Calculando estatísticas anuais BTC 1D
+2026-02-18 21:46:36,854 | INFO | EDA_MAIN | 
+      annual_return  volatility  max_drawdown
+year                                         
+2017       2.200958    1.102240     -0.348781
+2018      -0.730038    0.829330     -0.811848
+2019       0.943134    0.685375     -0.494125
+2020       3.019834    0.753746     -0.535979
+2021       0.597895    0.809852     -0.531414
+2022      -0.642071    0.636519     -0.669312
+2023       1.556073    0.440041     -0.200027
+2024       1.213058    0.530045     -0.261514
+2025      -0.063347    0.416308     -0.320225
+2026      -0.241947    0.642107     -0.351122
+2026-02-18 21:46:36,854 | INFO | EDA_MAIN | ===== DIAGNÓSTICO COMPLETO BTC 1D =====
+2026-02-18 21:46:36,862 | INFO | EDA_MAIN | Distribuição: {'mean_return': np.float64(0.0015299529541187554), 'std_return': np.float64(0.03577208325046481), 'skewness': np.float64(-0.233411258737699), 'kurtosis': np.float64(8.507669676229593), 'max_return': np.float64(0.22501392983789725), 'min_return': np.float64(-0.3950484717412017)}
+2026-02-18 21:46:36,864 | INFO | EDA_MAIN | Volatilidade: {'avg_volatility': np.float64(0.0326261774082044), 'max_volatility': np.float64(0.09609260578970724), 'min_volatility': np.float64(0.00873038115571681)}
+2026-02-18 21:46:36,869 | INFO | EDA_MAIN | Regime (% tempo): {'bull': 0.592795110968157, 'bear': 0.40688324220006433, 'sideways': 0.000321646831778707}
+2026-02-18 21:46:37,584 | INFO | EDA_MAIN | RR 1:2 puro: {'win_rate': 0.3984179850124896, 'total_trades': 2402}
+2026-02-18 21:46:37,584 | INFO | EDA_MAIN | Gerando labels RR 1:2 para BTC 4H
+2026-02-18 21:46:43,361 | INFO | EDA_MAIN | Total trades válidos: 13340
+2026-02-18 21:46:43,361 | INFO | EDA_MAIN | Win rate RR 1:2 global: 0.3339
+2026-02-18 21:46:43,372 | INFO | EDA_MAIN | RR por regime: {'bull': {'win_rate': np.float64(0.35666751983619144), 'total_trades': 7814}, 'bear': {'win_rate': np.float64(0.3016648570394499), 'total_trades': 5526}}
+2026-02-18 21:46:43,372 | INFO | EDA_MAIN | ===== FIM EDA =====

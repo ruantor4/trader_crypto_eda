@@ -1,0 +1,73 @@
+2026-02-19 19:31:11,728 | INFO | EDA_MAIN | ===== INÍCIO EDA =====
+2026-02-19 19:31:11,728 | INFO | EDA_MAIN | Iniciando auditoria de dados
+2026-02-19 19:31:11,728 | INFO | EDA_MAIN | Auditando BTC/USDT - 1d
+2026-02-19 19:31:11,740 | INFO | EDA_MAIN | Primeira data: 2017-08-17 00:00:00
+2026-02-19 19:31:11,740 | INFO | EDA_MAIN | Última data: 2026-02-19 00:00:00
+2026-02-19 19:31:11,740 | INFO | EDA_MAIN | Total candles: 3109
+2026-02-19 19:31:11,740 | INFO | EDA_MAIN | Duplicatas: 0
+2026-02-19 19:31:11,740 | INFO | EDA_MAIN | Gaps: 0
+2026-02-19 19:31:11,740 | INFO | EDA_MAIN | Auditando BTC/USDT - 4h
+2026-02-19 19:31:11,769 | INFO | EDA_MAIN | Primeira data: 2017-08-17 04:00:00
+2026-02-19 19:31:11,770 | INFO | EDA_MAIN | Última data: 2026-02-19 00:00:00
+2026-02-19 19:31:11,770 | INFO | EDA_MAIN | Total candles: 18632
+2026-02-19 19:31:11,770 | INFO | EDA_MAIN | Duplicatas: 0
+2026-02-19 19:31:11,770 | INFO | EDA_MAIN | Gaps: 16
+2026-02-19 19:31:11,770 | WARNING | EDA_MAIN | Primeiros gaps: [Timestamp('2018-02-08 04:00:00'), Timestamp('2018-02-08 08:00:00'), Timestamp('2018-02-08 12:00:00'), Timestamp('2018-02-08 16:00:00'), Timestamp('2018-02-08 20:00:00')]
+2026-02-19 19:31:11,770 | INFO | EDA_MAIN | Auditando ETH/USDT - 1d
+2026-02-19 19:31:11,777 | INFO | EDA_MAIN | Primeira data: 2017-08-17 00:00:00
+2026-02-19 19:31:11,778 | INFO | EDA_MAIN | Última data: 2026-02-19 00:00:00
+2026-02-19 19:31:11,778 | INFO | EDA_MAIN | Total candles: 3109
+2026-02-19 19:31:11,778 | INFO | EDA_MAIN | Duplicatas: 0
+2026-02-19 19:31:11,778 | INFO | EDA_MAIN | Gaps: 0
+2026-02-19 19:31:11,778 | INFO | EDA_MAIN | Auditando ETH/USDT - 4h
+2026-02-19 19:31:11,804 | INFO | EDA_MAIN | Primeira data: 2017-08-17 04:00:00
+2026-02-19 19:31:11,804 | INFO | EDA_MAIN | Última data: 2026-02-19 00:00:00
+2026-02-19 19:31:11,804 | INFO | EDA_MAIN | Total candles: 18632
+2026-02-19 19:31:11,804 | INFO | EDA_MAIN | Duplicatas: 0
+2026-02-19 19:31:11,804 | INFO | EDA_MAIN | Gaps: 16
+2026-02-19 19:31:11,804 | WARNING | EDA_MAIN | Primeiros gaps: [Timestamp('2018-02-08 04:00:00'), Timestamp('2018-02-08 08:00:00'), Timestamp('2018-02-08 12:00:00'), Timestamp('2018-02-08 16:00:00'), Timestamp('2018-02-08 20:00:00')]
+2026-02-19 19:31:11,804 | INFO | EDA_MAIN | Auditoria concluída
+2026-02-19 19:31:11,805 | INFO | EDA_MAIN | Calculando estatísticas anuais BTC 1D
+2026-02-19 19:31:11,823 | INFO | EDA_MAIN | 
+      annual_return  volatility  max_drawdown
+year                                         
+2017       2.200958    1.102240     -0.348781
+2018      -0.730038    0.829330     -0.811848
+2019       0.943134    0.685375     -0.494125
+2020       3.019834    0.753746     -0.535979
+2021       0.597895    0.809852     -0.531414
+2022      -0.642071    0.636519     -0.669312
+2023       1.556073    0.440041     -0.200027
+2024       1.213058    0.530045     -0.261514
+2025      -0.063347    0.416308     -0.320225
+2026      -0.241947    0.642107     -0.351122
+2026-02-19 19:31:11,823 | INFO | EDA_MAIN | ===== DIAGNÓSTICO COMPLETO BTC 1D =====
+2026-02-19 19:31:11,831 | INFO | EDA_MAIN | Distribuição: {'mean_return': np.float64(0.0015299529541187554), 'std_return': np.float64(0.03577208325046481), 'skewness': np.float64(-0.233411258737699), 'kurtosis': np.float64(8.507669676229593), 'max_return': np.float64(0.22501392983789725), 'min_return': np.float64(-0.3950484717412017)}
+2026-02-19 19:31:11,833 | INFO | EDA_MAIN | Volatilidade: {'avg_volatility': np.float64(0.0326261774082044), 'max_volatility': np.float64(0.09609260578970724), 'min_volatility': np.float64(0.00873038115571681)}
+2026-02-19 19:31:11,838 | INFO | EDA_MAIN | Regime (% tempo): {'bull': 0.592795110968157, 'bear': 0.40688324220006433, 'sideways': 0.000321646831778707}
+2026-02-19 19:31:12,558 | INFO | EDA_MAIN | RR 1:2 puro: {'win_rate': 0.3984179850124896, 'total_trades': 2402}
+2026-02-19 19:31:12,558 | INFO | EDA_MAIN | Gerando labels RR 1:2 para BTC 4H
+2026-02-19 19:31:28,019 | INFO | EDA_MAIN | Total trades válidos: 17313
+2026-02-19 19:31:28,019 | INFO | EDA_MAIN | Win rate RR 1:2 global: 0.3267
+2026-02-19 19:31:28,030 | INFO | EDA_MAIN | RR por regime: {'bull': {'win_rate': np.float64(0.3497918481944041), 'total_trades': 10329}, 'bear': {'win_rate': np.float64(0.2925257731958763), 'total_trades': 6984}}
+2026-02-19 19:31:28,045 | INFO | EDA_MAIN | RR Bull por volatilidade: {'low': {'win_rate': np.float64(0.35733882030178327), 'total_trades': 2916}, 'mid_low': {'win_rate': np.float64(0.3417624521072797), 'total_trades': 2610}, 'mid_high': {'win_rate': np.float64(0.3463395012067578), 'total_trades': 2486}, 'high': {'win_rate': np.float64(0.3542039355992844), 'total_trades': 2236}}
+2026-02-19 19:31:28,062 | INFO | EDA_MAIN | RR Bull por força tendência: {'bull_only': {'win_rate': np.float64(0.3497918481944041), 'total_trades': 10329}, 'bull_trend_active': {'win_rate': np.float64(0.3938356164383562), 'total_trades': 6424}, 'bull_trend_macro_up': {'win_rate': np.float64(0.39277830337432984), 'total_trades': 6342}}
+2026-02-19 19:31:28,074 | INFO | EDA_MAIN | RR Bull Trend por ano: {2017: {'win_rate': 0.4321223709369025, 'total_trades': 523}, 2018: {'win_rate': 0.2, 'total_trades': 120}, 2019: {'win_rate': 0.44166666666666665, 'total_trades': 600}, 2020: {'win_rate': 0.43120070113935144, 'total_trades': 1141}, 2021: {'win_rate': 0.37962962962962965, 'total_trades': 1080}, 2022: {'win_rate': 0.21666666666666667, 'total_trades': 60}, 2023: {'win_rate': 0.37345971563981045, 'total_trades': 1055}, 2024: {'win_rate': 0.3774597495527728, 'total_trades': 1118}, 2025: {'win_rate': 0.390646492434663, 'total_trades': 727}}
+2026-02-19 19:31:28,087 | INFO | EDA_MAIN | RR Bear por força tendência: {'bear_only': {'win_rate': np.float64(0.2925257731958763), 'total_trades': 6984}, 'bear_trend_active': {'win_rate': np.float64(0.24884405212274066), 'total_trades': 4758}}
+2026-02-19 19:32:00,087 | INFO | EDA_MAIN | Sensibilidade RR Bear: {1: {'win_rate': np.float64(0.5326497571505666), 'total_trades': 7412}, 1.5: {'win_rate': np.float64(0.42587749483826565), 'total_trades': 7265}, 2: {'win_rate': np.float64(0.352015732546706), 'total_trades': 7119}}
+2026-02-19 19:32:10,920 | INFO | EDA_MAIN | Bear RR 1.5 por ano: {2017: {'win_rate': 0.6044776119402985, 'total_trades': 134}, 2018: {'win_rate': 0.44060854300760677, 'total_trades': 1709}, 2019: {'win_rate': 0.3977272727272727, 'total_trades': 968}, 2020: {'win_rate': 0.3076923076923077, 'total_trades': 390}, 2021: {'win_rate': 0.441340782122905, 'total_trades': 537}, 2022: {'win_rate': 0.4603019970774476, 'total_trades': 2053}, 2023: {'win_rate': 0.28342245989304815, 'total_trades': 374}, 2024: {'win_rate': 0.3974358974358974, 'total_trades': 234}, 2025: {'win_rate': 0.36577181208053694, 'total_trades': 596}, 2026: {'win_rate': 0.5777777777777777, 'total_trades': 270}}
+2026-02-19 19:32:10,920 | INFO | EDA_MAIN | ===== WALK FORWARD ANALYSIS =====
+2026-02-19 19:32:40,630 | INFO | EDA_MAIN | --- Período 2017-2019 ---
+2026-02-19 19:32:40,632 | INFO | EDA_MAIN | Bull RR2 → WR: 0.3130 | Trades: 4699
+2026-02-19 19:32:40,633 | INFO | EDA_MAIN | Bear RR1.5 → WR: 0.3807 | Trades: 4830
+2026-02-19 19:32:40,633 | INFO | EDA_MAIN | --- Período 2020-2022 ---
+2026-02-19 19:32:40,635 | INFO | EDA_MAIN | Bull RR2 → WR: 0.3228 | Trades: 6205
+2026-02-19 19:32:40,635 | INFO | EDA_MAIN | Bear RR1.5 → WR: 0.3991 | Trades: 6415
+2026-02-19 19:32:40,636 | INFO | EDA_MAIN | --- Período 2023-2025 ---
+2026-02-19 19:32:40,638 | INFO | EDA_MAIN | Bull RR2 → WR: 0.3450 | Trades: 6150
+2026-02-19 19:32:40,638 | INFO | EDA_MAIN | Bear RR1.5 → WR: 0.4177 | Trades: 6392
+2026-02-19 19:32:40,639 | INFO | EDA_MAIN | ===== BACKTEST FINAL =====
+2026-02-19 19:32:41,371 | INFO | EDA_MAIN | Bull Backtest: {'final_capital': 0.005781425172387913, 'expectancy': np.float64(-0.01992722231848887), 'max_drawdown': np.float64(-0.9998265387628285), 'sharpe': np.float64(-0.22417926706480276), 'profit_factor': np.float64(0.9704040490692288), 'total_trades': 17313}
+2026-02-19 19:32:42,124 | INFO | EDA_MAIN | Bear Backtest: {'final_capital': 0.18870694948259623, 'expectancy': np.float64(-0.0018432664916495645), 'max_drawdown': np.float64(-0.9949251283483087), 'sharpe': np.float64(-0.02498619518670782), 'profit_factor': np.float64(0.996931659693166), 'total_trades': 17903}
+2026-02-19 19:32:42,124 | INFO | EDA_MAIN | ===== FIM WALK FORWARD =====
+2026-02-19 19:32:42,125 | INFO | EDA_MAIN | ===== FIM EDA =====
